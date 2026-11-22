@@ -20,19 +20,24 @@
     "image_url": "https://i.scdn.co/image/ab6761610000e5eb6ff0cd5ef2ecf733804984bb"
   },
   {
+    "artist_name": "Fall Out Boy",
+    "spotify_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
+    "image_url": "https://i.scdn.co/image/ab6761610000e5eb1854c707ee739f6bba1111ee"
+  },
+  {
     "artist_name": "Tame Impala",
     "spotify_url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb",
     "image_url": "https://i.scdn.co/image/ab6761610000e5ebe412a782245eb20d9626c601"
   },
   {
-    "artist_name": "Fall Out Boy",
-    "spotify_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
-    "image_url": "https://i.scdn.co/image/ab6761610000e5eb362011ebe6064c38e97e9aac"
-  },
-  {
     "artist_name": "Lady Gaga",
     "spotify_url": "https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms",
     "image_url": "https://i.scdn.co/image/ab6761610000e5ebaadc18cac8d48124357c38e6"
+  },
+  {
+    "artist_name": "My Chemical Romance",
+    "spotify_url": "https://open.spotify.com/artist/7FBcuc1gsnv6Y1nwFtNRCb",
+    "image_url": "https://i.scdn.co/image/ab6761610000e5eb0c55e74e435910793888f7cf"
   },
   {
     "artist_name": "MGMT",
@@ -43,10 +48,5 @@
     "artist_name": "Arctic Monkeys",
     "spotify_url": "https://open.spotify.com/artist/7Ln80lUS6He07XvHI8qqHH",
     "image_url": "https://i.scdn.co/image/ab6761610000e5eb7da39dea0a72f581535fb11f"
-  },
-  {
-    "artist_name": "Anri",
-    "spotify_url": "https://open.spotify.com/artist/0xGtOrmB2hnrNRLG3vhpSo",
-    "image_url": "https://i.scdn.co/image/ab67616d0000b273cfd93d36fe2365f9436587d1"
   }
 ]
