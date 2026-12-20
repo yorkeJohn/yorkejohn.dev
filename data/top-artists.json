@@ -1,13 +1,13 @@
 [
   {
-    "artist_name": "Muse",
-    "spotify_url": "https://open.spotify.com/artist/12Chz98pHFMPJEknJQMWvI",
-    "image_url": "https://i.scdn.co/image/ab6761610000e5ebccb215d769112ec422a59ce6"
-  },
-  {
     "artist_name": "Djo",
     "spotify_url": "https://open.spotify.com/artist/5p9HO3XC5P3BLxJs5Mtrhm",
     "image_url": "https://i.scdn.co/image/ab6761610000e5eb4113d395582d3667b7978430"
+  },
+  {
+    "artist_name": "Muse",
+    "spotify_url": "https://open.spotify.com/artist/12Chz98pHFMPJEknJQMWvI",
+    "image_url": "https://i.scdn.co/image/ab6761610000e5ebccb215d769112ec422a59ce6"
   },
   {
     "artist_name": "Green Day",
