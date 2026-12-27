@@ -10,6 +10,11 @@
     "image_url": "https://i.scdn.co/image/ab6761610000e5ebccb215d769112ec422a59ce6"
   },
   {
+    "artist_name": "Fall Out Boy",
+    "spotify_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
+    "image_url": "https://i.scdn.co/image/ab6761610000e5eb1854c707ee739f6bba1111ee"
+  },
+  {
     "artist_name": "Green Day",
     "spotify_url": "https://open.spotify.com/artist/7oPftvlwr6VrsViSDV7fJY",
     "image_url": "https://i.scdn.co/image/ab6761610000e5eb6ff0cd5ef2ecf733804984bb"
@@ -18,11 +23,6 @@
     "artist_name": "Gorillaz",
     "spotify_url": "https://open.spotify.com/artist/3AA28KZvwAUcZuOKwyblJQ",
     "image_url": "https://i.scdn.co/image/ab6761610000e5ebdd5b57b40cf2aaeccd07835e"
-  },
-  {
-    "artist_name": "Fall Out Boy",
-    "spotify_url": "https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX",
-    "image_url": "https://i.scdn.co/image/ab6761610000e5eb1854c707ee739f6bba1111ee"
   },
   {
     "artist_name": "Tame Impala",
